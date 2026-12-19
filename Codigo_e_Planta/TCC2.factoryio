@@ -1,0 +1,2189 @@
+﻿<FactoryIO Type="MySavedScene" Year="2026" Month="11" Day="17" Hour="15" Minute="12" Second="18" Version="2.4.3" GUID="00000000-0000-0000-0000-000000000000">
+  <Description Data="" />
+  <Camera>
+    <CameraPosition Name="Current" Type="FlyCamera">
+      <Data>
+        <CameraPosition X="38.76287" Y="3.186435" Z="15.50895" />
+        <CameraRotation X="0.1846932" Y="-0.7197409" Z="0.2091043" W="0.6357177" />
+      </Data>
+    </CameraPosition>
+  </Camera>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor4M" Key="af2a9403-3ca0-4c0a-8746-d716e21ea00c">
+      <Position X="280" Y="3" Z="186" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_inicio1" Address="1" Key="bd5c25b7-1ccb-43ec-be71-40ce1128220a" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor4M" Key="252e363c-53be-4a8d-9792-15a52f99e6a9">
+      <Position X="273" Y="3" Z="186" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_inicio2" Address="14" Key="c3033c30-dcd8-408f-a1a6-e1ecd5221137" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="PickNPlace" Key="5a1104ab-f798-43df-a6ca-5c7568672ae4">
+      <Position X="276" Y="11" Z="168" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="2" />
+    <OperatingMode Description="$C_PickNPlace_OM_DA_NAME">
+      <GroupIO Description="beamVoltage">
+        <AnalogueOutput Name="Robo_eixo_Y1" Address="0" Key="6536098e-da14-42d8-b0ee-ceafe0ebe881" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="5.312505" />
+      </GroupIO>
+      <GroupIO Description="pickerVoltage">
+        <AnalogueOutput Name="Robo_eixo_Z1" Address="1" Key="2925a400-794f-4e3b-94fc-396e331b20c5" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="7.34376" />
+      </GroupIO>
+      <GroupIO Description="headVoltage">
+        <AnalogueOutput Name="Robo_eixo_X1" Address="2" Key="a3c2a59c-c667-40b5-b447-2119661205cf" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="10" />
+      </GroupIO>
+      <GroupIO Description="beamDistance">
+        <AnalogueInput Name="Pick &amp; Place 0 Y Position (V)" Address="0" Key="8e58fbbb-057c-4360-a008-7026e68cb400" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="pickerDistance">
+        <AnalogueInput Name="Pick &amp; Place 0 Z Position (V)" Address="1" Key="a4281602-bb66-4961-88db-9c612354f7c1" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="headDistance">
+        <AnalogueInput Name="Pick &amp; Place 0 X Position (V)" Address="2" Key="b59c0d4d-72bc-4648-a098-56c3d7eaaa2b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="boxDetected">
+        <BinaryInput Name="Sensor_Robo1" Address="5" Key="41fb6a03-15af-42c9-9b41-449b4d0f0d32" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="gripperLimit">
+        <BinaryInput Name="Pick &amp; Place 0 (C Limit)" Address="6" Key="5a49157e-d449-444f-8a2b-2687dc259a80" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="turnGripper">
+        <BinaryOutput Name="Robo_rotacao1" Address="11" Key="a889029b-6288-4698-b018-f975d0789c6c" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="grab">
+        <BinaryOutput Name="Robo_ventosa1" Address="12" Key="632de58a-4e7b-4ce2-a0f4-b931e5249a1a" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="MovingVertically">
+        <BinaryInput Name="Pick &amp; Place 0 (Moving-Z)" Address="7" Key="f8500739-a49e-431a-89e0-7cfd3f54e69a" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="MovingHorizontally">
+        <BinaryInput Name="Pick &amp; Place 0 (Moving-XY)" Address="8" Key="962e7563-e5cc-4fb0-a856-8f99450fe313" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor2M" Key="55cbae0f-5b9e-4b5b-8df7-cef0848dfe05">
+      <Position X="292" Y="3" Z="168" />
+      <Rotation X="0" Y="0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="1" />
+    <OperatingMode Description="$C_BeltConveyor_OM_DoubleBinary_NAME">
+      <GroupIO Description="Rotate">
+        <BinaryOutput Name="Esteira_inicio_Fresa2" Address="21" Key="d34f3f24-7577-4793-8d66-71db46ba7884" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Reverse">
+        <BinaryOutput Name="Esteira_inicio_Fresa1" Address="45" Key="b4e03606-911a-4603-9296-d0dec71eb453" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="PickNPlace" Key="472a404e-41b8-48c4-ac9a-79fcd1feb1cc">
+      <Position X="276" Y="11" Z="113" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="2" />
+    <OperatingMode Description="$C_PickNPlace_OM_DA_NAME">
+      <GroupIO Description="beamVoltage">
+        <AnalogueOutput Name="Robo_eixo_Y2" Address="3" Key="6b72bc14-0f4b-40d4-999a-57e19d2643f1" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="pickerVoltage">
+        <AnalogueOutput Name="Robo_eixo_Z2" Address="4" Key="9ad2d36b-e587-4c17-b300-ed66e0dc6297" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="headVoltage">
+        <AnalogueOutput Name="Robo_eixo_X2" Address="5" Key="2c79715b-3093-44a9-926d-99d3f7164f02" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="2.656231" />
+      </GroupIO>
+      <GroupIO Description="beamDistance">
+        <AnalogueInput Name="Pick &amp; Place 1 Y Position (V)" Address="3" Key="e8d5f549-da0a-4047-b76e-c40dc735889f" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="pickerDistance">
+        <AnalogueInput Name="Pick &amp; Place 1 Z Position (V)" Address="4" Key="712a2dd3-b59f-4a0a-99ae-ed67ef097e50" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="headDistance">
+        <AnalogueInput Name="Pick &amp; Place 1 X Position (V)" Address="5" Key="abc44eaa-de87-4872-91dd-87c4b4174aa7" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+      <GroupIO Description="boxDetected">
+        <BinaryInput Name="Sensor_Robo2" Address="9" Key="1e858a09-a477-4d58-9f33-6c98a3abb699" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="gripperLimit">
+        <BinaryInput Name="Pick &amp; Place 1 (C Limit)" Address="15" Key="7d0c9da7-a09e-43f9-95b2-bc8b97cc04b8" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="turnGripper">
+        <BinaryOutput Name="Robo_rotacao2" Address="19" Key="2da73f1a-a35b-4446-8f72-f3f2297ad718" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="grab">
+        <BinaryOutput Name="Robo_ventosa2" Address="24" Key="b300b9ac-aa51-4f8a-a41a-6dc6d9b20eef" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="MovingVertically">
+        <BinaryInput Name="Pick &amp; Place 1 (Moving-Z)" Address="16" Key="28046d51-cd05-4dfa-9afd-9108df05feed" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="MovingHorizontally">
+        <BinaryInput Name="Pick &amp; Place 1 (Moving-XY)" Address="17" Key="410d2f0d-2b28-4b1b-b694-366851e7ff39" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor6M" Key="f71c9451-299f-446c-a85b-21ec4093a676">
+      <Position X="276" Y="3" Z="140" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_final2" Address="16" Key="7ba3f2d9-5234-449a-bc06-d9b12cdbafd6" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor6M" Key="399e8f2b-cb85-4399-acc9-b90f774b622a">
+      <Position X="283" Y="3" Z="140" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_final1" Address="17" Key="f0bb5572-fe90-491d-bd2f-31efb941a2e0" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="460c51c5-f641-494f-98de-d038712078d7">
+      <Position X="284" Y="8" Z="172" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Central_inicio1" Address="21" Key="8b3a556a-5736-44d3-828a-d711b990ebd4" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="3d11426e-f9c7-47a3-8a04-7fa9e755ade5">
+      <Position X="269" Y="8" Z="172" />
+      <Rotation X="0" Y="6.932711E-08" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Central_inicio2" Address="22" Key="9f7f813f-2313-43fa-9c1e-46b0b0bf0406" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="7c16a366-287a-4194-9cdc-b9b97ccd2bf4">
+      <Position X="285" Y="8" Z="172" />
+      <Rotation X="0" Y="-0.7071067" Z="0" W="-0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Fresa" Address="23" Key="b2944bb0-e02c-47f4-82dc-25a919a12e75" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="4641021d-db48-4dba-b0a0-f0ce33be23d0">
+      <Position X="264" Y="8" Z="163" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="4" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Central_final3" Address="25" Key="c19b308d-4449-4352-9306-d2aaf31e1c34" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="d9714f77-3edb-4252-967b-7426c6eadee9">
+      <Position X="272" Y="8" Z="163" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="5" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Central_final2" Address="26" Key="f70dcfc2-e01d-45ab-a5ea-e675d9b9318f" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="0ca63595-99c8-43cd-8690-930d2fc1e34a">
+      <Position X="287" Y="8" Z="163" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="6" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Central_final1" Address="27" Key="ac0e274b-e2c9-403f-be2c-2c4153a4dbfe" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="bdb7b3cb-7857-4c6a-89b2-9ab82ee953d2">
+      <Position X="272" Y="8" Z="118" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="7" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_final2" Address="28" Key="797c5155-de96-4dac-8355-fc5d090353b9" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="ca0b17e6-e81e-459e-b3aa-b32bba9fe349">
+      <Position X="287" Y="8" Z="118" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="8" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_final1" Address="29" Key="a03e39dd-c684-4431-9850-401a5f9b6b28" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="CurvedBeltConveyor" Key="23aac9eb-0159-422a-9811-3fdc0e3ddeab">
+      <Position X="328" Y="3" Z="194" />
+      <Rotation X="0" Y="0.7071068" Z="0" W="-0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_CurvedRollerConveyor_OM_CW_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Curva_Fresa2" Address="42" Key="40aa2cba-8a62-44e5-9562-5f929cd5387d" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor2M" Key="7b23bc05-085e-4e93-855d-0a62bb3654aa">
+      <Position X="314" Y="3" Z="130" />
+      <Rotation X="0" Y="0.7071068" Z="0" W="-0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="7" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Fresa3" Address="54" Key="ec89fd1e-414d-4b41-be66-740655cf5b6a" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor2M" Key="73a5eeb9-90cb-4194-a164-0a07e3d9a61a">
+      <Position X="316" Y="3" Z="194" />
+      <Rotation X="0" Y="0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="8" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Fresa2" Address="55" Key="514203d9-be21-4b97-a0ab-97cf9ec94d1c" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="CurvedBeltConveyor" Key="c71f9f05-5c67-4534-b21f-dcbc1075ed7a">
+      <Position X="303" Y="3" Z="194" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="8" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_CurvedRollerConveyor_OM_CW_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Curva_Fresa1" Address="67" Key="97bffa97-9c80-4437-a0e6-4fc213636626" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="MachiningCenter" Key="bda9424d-d054-4caf-bdfa-6a1415e22e58">
+      <Position X="339" Y="9" Z="167" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_OM_Default_NAME">
+      <GroupIO Description="produceLids">
+        <BinaryOutput Name="Fresa" Address="56" Key="b83193f8-2119-4e20-ada7-cca2e3ce52db" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="start">
+        <BinaryOutput Name="Maquina_Fresa_Start" Address="73" Key="a9b2b678-be92-45d0-a00c-cfd2acdabb2d" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+      <GroupIO Description="stop">
+        <BinaryOutput Name="Maquina_Fresa_Stop" Address="74" Key="677906ef-58bf-46ad-a5a8-3a0a0552233b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="reset">
+        <BinaryOutput Name="Maquina_Fresa_reset" Address="75" Key="55404c5c-d888-4c0d-aa32-8353f01bb920" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="isBusy">
+        <BinaryInput Name="Machining Center 1 (Is Busy)" Address="39" Key="7a47507e-26ac-49d2-a7a7-1e1080eab255" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="hasError">
+        <BinaryInput Name="Machining Center 1 (Has Error)" Address="40" Key="844ce2b4-ce41-4227-b768-c146295e458c" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="door">
+        <BinaryInput Name="Machining Center 1 (Opened)" Address="41" Key="4b2084b2-5139-4898-963f-326545e42bc2" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="progress">
+        <IntInput Name="Machining Center 1 (Progress)" Address="1" Key="961d415d-7418-475a-a863-86f5cdad7918" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="CurvedBeltConveyor" Key="698b7a13-b1a8-48b5-9364-f06c57e991b4">
+      <Position X="327" Y="3" Z="130" />
+      <Rotation X="0" Y="0" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="9" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_CurvedRollerConveyor_OM_CW_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Curva_Fresa3" Address="100" Key="73f11f38-5db1-4d13-96c7-078d7f4b1e4a" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor4M" Key="37651766-53c8-4c89-ab38-9d1e8aee6ea4">
+      <Position X="303" Y="3" Z="174" />
+      <Rotation X="0" Y="0" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="3" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Fresa1" Address="79" Key="e5338166-2a1b-4578-a869-e469e057417d" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor4M" Key="6074fc20-3397-4fff-8c7c-e2320e6942bd">
+      <Position X="303" Y="3" Z="142" />
+      <Rotation X="0" Y="0" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="6" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Fresa4" Address="78" Key="65bb40a9-c496-4878-9e01-1716de1009be" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="PivotArmSorter" Key="e34c5c68-c896-4a25-a847-1ece01d76e0d">
+      <Position X="307" Y="6" Z="168" />
+      <Rotation X="0" Y="0" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_PivotArmSorter_OM_TurnLeft_NAME">
+      <GroupIO Description="Turn">
+        <BinaryOutput Name="Direcao_Fresa" Address="80" Key="2eb43d9d-daaa-4174-87a6-8e8e6f99d210" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Rotate">
+        <BinaryOutput Name="Direcao_Fresa+" Address="81" Key="e81bd910-699c-48c1-b8e9-6fcf700892fa" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Reverse">
+        <BinaryOutput Name="Pivot Arm Sorter 0 Belt (-)" Address="82" Key="9a43fa03-108c-4d23-aaac-bffb4e025352" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Aligner2" Key="df718fbe-0e03-4da9-9e92-608daf93bd38">
+      <Position X="321" Y="8" Z="196" />
+      <Rotation X="-0.7071068" Y="0" Z="0.7071068" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="-1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="-1" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="WheelAligner" Key="89453c22-8532-45f5-9547-796fc4ce6c55">
+      <Position X="299" Y="8" Z="172" />
+      <Rotation X="0" Y="0" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="-1" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="WheelAligner" Key="32ae0188-4a0e-41be-8a09-9c4dee54d445">
+      <Position X="308" Y="8" Z="134" />
+      <Rotation X="0" Y="0" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="-1" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="ConveyorScale" Key="323369d9-c81b-4180-a148-e6e0815ed833">
+      <Position X="328" Y="1" Z="140" />
+      <Rotation X="0" Y="0" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_ConveyorScale_OM_Default20_NAME">
+      <GroupIO Description="Rotate">
+        <BinaryOutput Name="Esteira_balanca_Fresa+" Address="9" Key="3436fe67-a1de-429c-acb8-dc2507f1b4b1" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Reverse">
+        <BinaryOutput Name="Esteira_balanca_Fresa-" Address="15" Key="0747752a-c88b-4bc7-9685-5656e9932f06" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Weight">
+        <AnalogueInput Name="Balanca_Fresa" Address="6" Key="fed37208-30a8-4889-9b65-f0559c37d151" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="ElectricSwitchboard" Key="0d9661be-52f5-4948-a5d9-c916027f0516">
+      <Position X="264" Y="6" Z="177" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="StartPushButton" Key="db273899-8283-4b80-8d76-a7ee4198fbff">
+      <Position X="265" Y="7" Z="179" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_PushButton_OM_MomentaryAction_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Botao_Start0" Address="0" Key="ecb18e54-6a43-4b6b-bae5-ecfcdd1d8522" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="Luz_Start0" Address="39" Key="689eb85d-12e5-495d-b0a7-e5167b0fcd85" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="StartPushButton" Key="7c58394e-b653-4787-8ea9-e9183b02139c">
+      <Position X="265" Y="5" Z="179" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_PushButton_OM_MomentaryAction_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Botao_Start1" Address="1" Key="257c4646-b2fd-46b9-8f44-5560c2f5561b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="Luz_Start1" Address="40" Key="33b34890-31d3-4258-a17e-49d92e7a181b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Column" Key="e92f63db-7254-44ff-961a-b6abcb9b7976">
+      <Position X="281" Y="8" Z="226" />
+      <Rotation X="0" Y="0.7071069" Z="0" W="0.7071066" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="StopPushButton" Key="db73dae9-2061-4c2b-b7c1-364273bdae36">
+      <Position X="263" Y="7" Z="179" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_PushButton_OM_MomentaryAction_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Botao_Stop" Address="10" Key="3fba06dd-ea16-4404-959a-2cee83fd65d2" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="Luz_Stop" Address="47" Key="fb3673c2-8440-4776-90c6-58152a92b3ef" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="TwoAxisPickNPlace" Key="883e5ddd-9bd5-40b4-ae17-46eb93af9521">
+      <Position X="222" Y="10" Z="113" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_TwoAxisPickNPlace_OM_Binary_NAME">
+      <GroupIO Description="Picker">
+        <BinaryInput Name="Two-Axis Pick &amp; Place 0 (Moving Z)" Address="3" Key="a721abcf-721a-4963-87de-ad6ca6778960" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="MP_Z" Address="7" Key="3a8ddd68-46bf-4657-bbbe-4e31f5bfae41" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Arm">
+        <BinaryInput Name="Two-Axis Pick &amp; Place 0 (Moving X)" Address="11" Key="cf9427f5-f0f1-4bb1-bebd-9e3a8a81ff34" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="MP_X" Address="10" Key="19086f20-db62-4db2-802e-8c16bb071855" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Gripper">
+        <BinaryInput Name="Two-Axis Pick &amp; Place 0 (Detected)" Address="12" Key="e5537d95-6b38-461e-b278-fa983bc5e30b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="True" ForcedValue="False" />
+        <BinaryOutput Name="MP_ventosa" Address="18" Key="7a10d792-a1de-469a-b305-940c85d1baef" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="ArmRotate">
+        <BinaryInput Name="Two-Axis Pick &amp; Place 0 (Rotating)" Address="13" Key="5c20dcf3-7371-4ad1-8a17-377f84580830" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="Two-Axis Pick &amp; Place 0 Rotate CW" Address="20" Key="67d98087-2701-47bd-9f16-4e272f58e105" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="Two-Axis Pick &amp; Place 0 Rotate CCW" Address="25" Key="7760d45b-95e9-4433-8785-6d76066f42f1" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="GripperRotate">
+        <BinaryInput Name="Sensor_Maq_MP" Address="14" Key="8d2d683b-21e3-4f5b-8b0d-da00210b7d7c" OpenCircuit="False" ShortCircuit="False" UseForcedValue="True" ForcedValue="False" />
+        <BinaryOutput Name="Rotacao_direita_MP" Address="26" Key="59fb38de-93a0-458c-b735-d05b05058fd7" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+        <BinaryOutput Name="Two-Axis Pick &amp; Place 0 Gripper CCW" Address="27" Key="82a9315f-df92-4e85-b348-2e350eead926" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="e649671a-d9dc-4f9e-9332-a9808ed007f4">
+      <Position X="227" Y="8" Z="109" />
+      <Rotation X="0" Y="-0.707107" Z="0" W="0.7071066" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="11" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_MP_inicio" Address="35" Key="fa4ef351-aa59-458a-86fe-42257ed98bf7" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="InductiveSensor" Key="fd71209e-5a4e-4012-9a0f-e418cbf121d8">
+      <Position X="270" Y="8" Z="167" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Indutivo" Address="36" Key="69932e7e-20c8-4dfe-ab2c-a25967416f17" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.1" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="CurvedBeltConveyor" Key="17dd5aaf-a1d0-42e9-89c2-86f80994f4fc">
+      <Position X="225" Y="3" Z="142" />
+      <Rotation X="0" Y="0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_CurvedRollerConveyor_OM_CW_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Curva_Torno2" Address="0" Key="d3d3061f-62f4-4861-aae5-70aaaad98055" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor2M" Key="ae193825-b920-4081-acc4-2feaa3eacc75">
+      <Position X="239" Y="3" Z="206" />
+      <Rotation X="0" Y="0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Torno3" Address="4" Key="fdac8122-2400-423a-9ef6-c600ded59abb" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor2M" Key="c2aba63f-9a39-40ea-8b7c-c2d1052968f4">
+      <Position X="237" Y="3" Z="142" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Torno2" Address="5" Key="dcab81af-5d18-423d-bded-31680e6d46ae" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="CurvedBeltConveyor" Key="cfbd5c74-fefc-4b94-a5c3-e5542d8455d1">
+      <Position X="250" Y="3" Z="142" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="3" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_CurvedRollerConveyor_OM_CW_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Curva_Torno1" Address="6" Key="ab6884ca-ea39-4b25-a03b-f5991f168913" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="MachiningCenter" Key="0a6f77c1-0c3e-4e4c-9fdb-d90bda177775">
+      <Position X="214" Y="9" Z="169" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_OM_Default_NAME">
+      <GroupIO Description="produceLids">
+        <BinaryOutput Name="Torno" Address="28" Key="b6af4279-5d8c-45c7-9eeb-ad81cc9cc4b0" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="start">
+        <BinaryOutput Name="Maquina_Torno_Start" Address="29" Key="a97937f4-77ef-4dba-87f5-c225af7a8bcd" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+      <GroupIO Description="stop">
+        <BinaryOutput Name="Maquina_Torno_Stop" Address="30" Key="a8eef1bc-a163-40a6-be0c-74bb1ec421ea" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="reset">
+        <BinaryOutput Name="Maquina_Torno_Reset" Address="31" Key="4cf9822a-0b4d-4da1-934c-90b3e087ac50" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="isBusy">
+        <BinaryInput Name="Machining Center 0 (Is Busy)" Address="2" Key="b4069402-7058-4984-833e-4f33f80f12b4" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="hasError">
+        <BinaryInput Name="Machining Center 0 (Has Error)" Address="18" Key="13d0d0f5-08c4-4f6f-811f-f8a6959fb994" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="door">
+        <BinaryInput Name="Machining Center 0 (Opened)" Address="19" Key="8e8faced-46aa-4b7b-a092-e6a5e19c2db3" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="progress">
+        <IntInput Name="Machining Center 0 (Progress)" Address="0" Key="c2b089a7-7f73-4599-be5f-0ffa117070f4" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="CurvedBeltConveyor" Key="c0788a0b-097b-4968-87d9-f5e384eb6214">
+      <Position X="226" Y="3" Z="206" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="5" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_CurvedRollerConveyor_OM_CW_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Curva_Torno3" Address="32" Key="ece76bd0-b369-46dc-85f5-44b0b9bdccd7" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor4M" Key="98353659-64b5-4247-bb8c-e9cba513f3fa">
+      <Position X="250" Y="3" Z="162" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="7" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Torno1" Address="35" Key="99f84607-e71d-47ec-a9af-cd6006471832" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor4M" Key="d235db77-9e7e-4164-8987-17e4bd82d1db">
+      <Position X="250" Y="3" Z="194" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="8" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_Torno4" Address="36" Key="5d0d218f-0db2-432b-af62-cf82cd35b843" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="PivotArmSorter" Key="6125c81d-b55e-49de-8aba-f16a31d120d9">
+      <Position X="246" Y="6" Z="168" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_PivotArmSorter_OM_TurnLeft_NAME">
+      <GroupIO Description="Turn">
+        <BinaryOutput Name="Direcao_Torno" Address="37" Key="817a09a1-93c4-423f-ba38-5f294144f5fd" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Rotate">
+        <BinaryOutput Name="Direcao_Torno+" Address="38" Key="7ef250d6-4c98-4b40-9352-171f622527a6" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Reverse">
+        <BinaryOutput Name="Pivot Arm Sorter 1 Belt (-)" Address="44" Key="44b013c9-ebab-426d-bb40-e5f2e940ed68" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Aligner2" Key="eed6a59c-415e-45a2-957a-58118a84c013">
+      <Position X="232" Y="8" Z="140" />
+      <Rotation X="-0.7071068" Y="0" Z="-0.7071068" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="-1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="-1" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="WheelAligner" Key="004d815f-4cf1-43b5-a8c4-8f311e1c7a74">
+      <Position X="254" Y="8" Z="164" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="-1" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="WheelAligner" Key="c4f50b30-02fb-4d19-bdc1-23c406fd8a31">
+      <Position X="245" Y="8" Z="202" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="-1" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="ConveyorScale" Key="be89d4f8-8d75-4cb6-90d7-8278c56f5ca9">
+      <Position X="225" Y="1" Z="196" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_ConveyorScale_OM_Default20_NAME">
+      <GroupIO Description="Rotate">
+        <BinaryOutput Name="Esteira_balanca_Torno+" Address="48" Key="0bc8d12c-a7fb-46b7-97ed-b7b5103643c5" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Reverse">
+        <BinaryOutput Name="Esteira_balanca_Torno-" Address="49" Key="0ba4c97b-c403-44db-80d4-09150c8f92a8" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Weight">
+        <AnalogueInput Name="Balanca_Torno" Address="8" Key="44f34f99-ebf5-4acf-8894-394f07758fa6" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="0" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor2M" Key="c1933b9b-d479-4916-849c-702dbca4db7b">
+      <Position X="261" Y="3" Z="168" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="5" CurrentOperatingMode="1" />
+    <OperatingMode Description="$C_BeltConveyor_OM_DoubleBinary_NAME">
+      <GroupIO Description="Rotate">
+        <BinaryOutput Name="Esteira_inicio_Torno2" Address="51" Key="7a2ae448-c9d9-43d6-983e-6789fe58d7ec" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Reverse">
+        <BinaryOutput Name="Esteira_inicio_Torno1" Address="52" Key="26837693-5642-472c-aa4f-9955a41a6545" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="23a34149-f45e-496d-9028-082e4d348916">
+      <Position X="268" Y="8" Z="172" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="-0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="-1" />
+    </Proxy>
+    <ComponentIO Index="3" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Torno" Address="20" Key="60f83cc4-c495-4071-a351-d3ee6183f70d" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="3b217e89-24ab-4167-8a1f-93b8770a4359">
+      <Position X="269" Y="8" Z="109" />
+      <Rotation X="0" Y="0.7071071" Z="0" W="-0.7071065" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="12" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_MP_final" Address="24" Key="3175153c-9a09-411c-bb0d-7f4ce0994815" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor6M" Key="f32d4b96-65be-485e-a372-a26e5f111463">
+      <Position X="269" Y="3" Z="140" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_BeltConveyor_OM_SingleBinary_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Esteira_final3" Address="41" Key="55fe2f33-aab4-4f39-94a0-f64e6436fb6b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="BeltConveyor6M" Key="cd67e96d-33f2-473e-a885-321d0ee4850b">
+      <Position X="248" Y="3" Z="113" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="3" CurrentOperatingMode="1" />
+    <OperatingMode Description="$C_BeltConveyor_OM_DoubleBinary_NAME">
+      <GroupIO Description="Rotate">
+        <BinaryOutput Name="Esteira_MP_direita" Address="8" Key="3a5a74a9-f62e-44e0-809b-1feaa76b862b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+      <GroupIO Description="Reverse">
+        <BinaryOutput Name="Esteira_MP_esquerda" Address="13" Key="4589c1c3-c588-40df-a13e-058739a0943c" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Encoder Enabled="False" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="WheelAligner" Key="a394db23-e589-418e-93b4-527989a42955">
+      <Position X="265" Y="8" Z="117" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="-1" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="302a06d1-f8f2-449e-878b-d359f0fed9bf">
+      <Position X="269" Y="8" Z="198" />
+      <Rotation X="0" Y="6.932711E-08" Z="0" W="-1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="13" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_inicio2" Address="4" Key="b2d939d6-6065-4e42-844a-7f223ab08ec3" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="DiffusePhotoelectricSensor" Key="26e74817-f358-4e0b-9ce7-0a28685dd0e7">
+      <Position X="284" Y="8" Z="198" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="14" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_inicio1" Address="32" Key="345623b8-dec9-4d53-8760-4fbf200d51b2" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.8" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="StartPushButton" Key="e7c5b879-93d1-43e4-a77e-2d5de7496aeb">
+      <Position X="263" Y="5" Z="179" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_PushButton_OM_MomentaryAction_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Botao_Start2" Address="33" Key="1153f01f-35c1-4b6b-83f4-ea8ece2c7a32" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="Luz_Start2" Address="43" Key="df720fd4-786e-42d4-ac4e-2317238baf2b" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Remover" Key="0532e8dd-2ddc-4b00-8aaa-ae5db1c9757f">
+      <Position X="288" Y="12" Z="114" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_Remover_OM_Default_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Remover 2 (Remove)" Address="33" Key="4527265b-9d9a-497a-b118-6e6dc0e31551" OpenCircuit="False" ShortCircuit="True" UseForcedValue="False" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Remover>
+      <Bases Pallet="True" SquarePallet="True" StackableBox="True" />
+      <Parts BoxS="True" BoxM="True" BoxL="True" PalletizingBox="True" RawMaterialBlue="True" RawMaterialGreen="True" RawMaterialMetal="True" ProductBaseBlue="True" ProductBaseGreen="True" ProductBaseMetal="True" ProductLidBlue="True" ProductLidGreen="True" ProductLidMetal="True" StackableBox="True" />
+    </Remover>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="StackableBox" Key="47831057-4c45-4c93-9f08-982d863d56a4">
+      <Position X="281" Y="1" Z="98" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="ChuteConveyorLow" Key="4d9a9d5b-009a-49da-be1a-a1dd16f84304">
+      <Position X="272" Y="4" Z="105" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="ChuteConveyorLow" Key="4f31b794-331a-4e50-96f9-e59429aa9373">
+      <Position X="281" Y="4" Z="105" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="StackableBox" Key="06462be6-346c-4289-bc01-271d7d1be247">
+      <Position X="272" Y="1" Z="98" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="0" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="StartPushButton" Key="fec9817b-bab4-407d-b783-facf5c038214">
+      <Position X="263" Y="4" Z="179" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="3" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_PushButton_OM_MomentaryAction_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Botao_Start3" Address="30" Key="ff22f9fe-1f68-4b3c-b380-ef04e601858c" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+        <BinaryOutput Name="Luz_Start3" Address="23" Key="ee472e79-9cda-4c10-ad1a-8c680e01e556" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="EmergencyStopButton" Key="e7fe5abe-7862-410a-a9e4-44c65e24c886">
+      <Position X="264" Y="6" Z="179" />
+      <Rotation X="0" Y="-0.7071068" Z="0" W="0.7071068" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="-1" Y="0" Z="0" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="0" Y="0" Z="1" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_OM_Default_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Emergencia" Address="31" Key="142dc9f9-7ef9-4e26-8940-54bab7da1f2e" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Emitter" Key="3b50de3e-946f-4cdc-91e0-528c10fd6b74">
+      <Position X="280" Y="9" Z="198" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_Emitter_OM_Default_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Emitter 1 (Emit)" Address="2" Key="3ee6e13c-5a4b-4adb-b060-e344381ce767" OpenCircuit="False" ShortCircuit="False" UseForcedValue="True" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Emitter MinTimeToEmit="5" MaxTimeToEmit="5" UpTo="1" RandomPartPosition="False" RandomPartOrientation="False">
+      <Bases None="True" />
+      <Parts RawMaterialGreen="True" />
+    </Emitter>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Emitter" Key="0f348dad-b36c-490d-b4bd-b55c8b4f6054">
+      <Position X="273" Y="9" Z="198" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="2" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_Emitter_OM_Default_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Emitter 2 (Emit)" Address="3" Key="6d11a915-2cfd-4e05-a642-1c5d681fd853" OpenCircuit="False" ShortCircuit="False" UseForcedValue="True" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Emitter MinTimeToEmit="145" MaxTimeToEmit="150" UpTo="1" RandomPartPosition="False" RandomPartOrientation="False">
+      <Bases None="True" />
+      <Parts RawMaterialBlue="True" />
+    </Emitter>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Emitter" Key="1b68b276-bb2c-4d4b-ab95-fa96535aedf8">
+      <Position X="273" Y="13" Z="198" />
+      <Rotation X="0" Y="0" Z="0" W="1" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="3" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_Emitter_OM_Default_NAME">
+      <GroupIO Description="Default">
+        <BinaryOutput Name="Emitter 3 (Emit)" Address="22" Key="5fd145d7-d6cf-4fa9-9347-1d220eccee47" OpenCircuit="False" ShortCircuit="False" UseForcedValue="True" ForcedValue="True" />
+      </GroupIO>
+    </OperatingMode>
+    <Emitter MinTimeToEmit="25" MaxTimeToEmit="25" UpTo="1" RandomPartPosition="False" RandomPartOrientation="False">
+      <Bases />
+      <Parts RawMaterialMetal="True" />
+    </Emitter>
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Aligner2" Key="d0f45c7d-deb2-4f00-a55a-f42f3fd3b5b9">
+      <Position X="300" Y="8" Z="144" />
+      <Rotation X="1" Y="0" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="-1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Aligner2" Key="9012a7d6-97f3-422f-ba75-913119dc9364">
+      <Position X="306" Y="8" Z="155" />
+      <Rotation X="0" Y="0" Z="1" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="-1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Aligner2" Key="ef46914f-a977-493d-becc-f2ae263390df">
+      <Position X="247" Y="8" Z="181" />
+      <Rotation X="1" Y="0" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="-1" Z="0" />
+      <Right X="1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="Aligner2" Key="32e63c9d-d3a4-455b-ae1f-f0716abdf32b">
+      <Position X="253" Y="8" Z="192" />
+      <Rotation X="0" Y="0" Z="1" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="1" />
+      <Up X="0" Y="-1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="WheelAligner" Key="1f265c8f-c7af-46a0-a2de-e747359393b4">
+      <Position X="254" Y="8" Z="173" />
+      <Rotation X="0" Y="1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="0" CurrentOperatingMode="7" />
+    <OperatingMode Description="$C_Color_White" />
+  </Object>
+  <Object Locked="False" GroupKey="00000000-0000-0000-0000-000000000000">
+    <Proxy PrefabName="InductiveSensor" Key="959a5feb-a351-4913-a982-449b5c6a7ca6">
+      <Position X="270" Y="8" Z="169" />
+      <Rotation X="0" Y="-1" Z="0" W="0" />
+      <FineRotation>0</FineRotation>
+      <FinePosition>0</FinePosition>
+      <Forward X="0" Y="0" Z="-1" />
+      <Up X="0" Y="1" Z="0" />
+      <Right X="-1" Y="0" Z="0" />
+    </Proxy>
+    <ComponentIO Index="1" CurrentOperatingMode="0" />
+    <OperatingMode Description="$C_DefaultSensor_OM_Binary_NAME">
+      <GroupIO Description="Default">
+        <BinaryInput Name="Sensor_Indutivo2" Address="34" Key="00b86393-82a7-467a-b3a0-c79d433ed761" OpenCircuit="False" ShortCircuit="False" UseForcedValue="False" ForcedValue="False" />
+      </GroupIO>
+    </OperatingMode>
+    <Sensor Range="0.1" />
+  </Object>
+  <Instructor Password="" LockCurrentParts="False" RunModeOnly="False" HideFailures="False" />
+  <Drivers CurrentDriver="16384" RunInputKey="f8390b4e-2509-4494-a09e-f169a7ea2cb0" PauseInputKey="88dd3879-ed34-46e1-be1f-9c0fd816a1fb" ResetInputKey="ca352faf-f789-4183-be92-61fdd3534b03" TimeScaleInputKey="987039df-de53-47b1-b4fa-e70fb38f8118" RunOutputKey="aae6f9a3-b18a-4f5d-b1bc-24737525eece" PauseOutputKey="de52ba4d-8fb2-4f2d-8aa9-64ad423efa8b" ResetOutputKey="2569b9c1-50bd-4d19-952e-bffe1a60aa6f" CameraIndexOutputKey="7d5b1571-4d29-4e0f-ae82-d446b7ab5184">
+    <Advantech4750>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="0" NumericOutputCount="0" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties BoardCount="1">
+        <Board InvertBitInputs="False" InvertBitOutputs="False" />
+      </Properties>
+    </Advantech4750>
+    <Advantech4704>
+      <PointIOCount BitInputCount="8" BitOutputCount="8" FloatInputCount="2" FloatOutputCount="8" IntInputCount="0" IntOutputCount="0" NumericInputCount="0" NumericOutputCount="0" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties BoardCount="1">
+        <Board InvertBitInputs="False" InvertBitOutputs="False" />
+      </Properties>
+    </Advantech4704>
+    <AllenBradleyLogix5000>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="4" FloatOutputCount="4" IntInputCount="4" IntOutputCount="4" NumericInputCount="0" NumericOutputCount="0" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties BitInputPrefix="BOOL_IN_" BitOutputPrefix="BOOL_OUT_" FloatInputPrefix="FLOAT_IN_" FloatOutputPrefix="FLOAT_OUT_" IntInputPrefix="INT_IN_" IntOutputPrefix="INT_OUT_" />
+    </AllenBradleyLogix5000>
+    <AllenBradleyMicro800>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="4" FloatOutputCount="4" IntInputCount="4" IntOutputCount="4" NumericInputCount="0" NumericOutputCount="0" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties BitInputPrefix="BOOL_IN_" BitOutputPrefix="BOOL_OUT_" FloatInputPrefix="FLOAT_IN_" FloatOutputPrefix="FLOAT_OUT_" IntInputPrefix="INT_IN_" IntOutputPrefix="INT_OUT_" />
+    </AllenBradleyMicro800>
+    <AllenBradleyMicroLogix>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="4" FloatOutputCount="4" IntInputCount="4" IntOutputCount="4" NumericInputCount="0" NumericOutputCount="0" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="4" IntInputOffset="0" IntOutputOffset="4" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties BitInputPrefix="B3:" BitOutputPrefix="O:0." FloatInputPrefix="F8:" FloatOutputPrefix="F8:" IntInputPrefix="N7:" IntOutputPrefix="N7:" />
+    </AllenBradleyMicroLogix>
+    <AllenBradleySLC5>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="4" FloatOutputCount="4" IntInputCount="4" IntOutputCount="4" NumericInputCount="0" NumericOutputCount="0" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="4" IntInputOffset="0" IntOutputOffset="4" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <FloatOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <IntOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties BitInputPrefix="B3:" BitOutputPrefix="O:2." FloatInputPrefix="F8:" FloatOutputPrefix="F8:" IntInputPrefix="N7:" IntOutputPrefix="N7:" />
+    </AllenBradleySLC5>
+    <Automgen>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="8" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="200" NumericOutputOffset="300" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties ScaleFactor="100" />
+    </Automgen>
+    <ControlIO />
+    <MHJ>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="8" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="100" NumericOutputOffset="100" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+    </MHJ>
+    <ModbusTCPClient>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="8" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties ReadCoils="False" ReadHoldingRegisters="False" ScaleFactor="100" />
+    </ModbusTCPClient>
+    <ModbusTCPServer>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="8" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="0" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties ReadInputDiscretes="False" WriteCoils="False" ReadInputRegisters="False" WriteHoldingRegisters="False" ScaleFactor="100" />
+    </ModbusTCPServer>
+    <OPCClientDA>
+      <Server Url="opcda://localhost/CoDeSys.OPC.DA" Name="CoDeSys.OPC.DA" ItemCount="75" MaxItemCount="100" StartsWithFilter="" ContainsFilter="" />
+      <Item0 InputPointIOKey="fed37208-30a8-4889-9b65-f0559c37d151" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Balanca_Fresa" ItemDisplayName="Balanca_Fresa" />
+      <Item1 InputPointIOKey="44f34f99-ebf5-4acf-8894-394f07758fa6" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Balanca_Torno" ItemDisplayName="Balanca_Torno" />
+      <Item2 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="97bffa97-9c80-4437-a0e6-4fc213636626" ItemName="PLC_GW3.Application.GVL.Curva_Fresa1" ItemDisplayName="Curva_Fresa1" />
+      <Item3 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="40aa2cba-8a62-44e5-9562-5f929cd5387d" ItemName="PLC_GW3.Application.GVL.Curva_Fresa2" ItemDisplayName="Curva_Fresa2" />
+      <Item4 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="73f11f38-5db1-4d13-96c7-078d7f4b1e4a" ItemName="PLC_GW3.Application.GVL.Curva_Fresa3" ItemDisplayName="Curva_Fresa3" />
+      <Item5 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="ab6884ca-ea39-4b25-a03b-f5991f168913" ItemName="PLC_GW3.Application.GVL.Curva_Torno1" ItemDisplayName="Curva_Torno1" />
+      <Item6 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="d3d3061f-62f4-4861-aae5-70aaaad98055" ItemName="PLC_GW3.Application.GVL.Curva_Torno2" ItemDisplayName="Curva_Torno2" />
+      <Item7 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="ece76bd0-b369-46dc-85f5-44b0b9bdccd7" ItemName="PLC_GW3.Application.GVL.Curva_Torno3" ItemDisplayName="Curva_Torno3" />
+      <Item8 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="2eb43d9d-daaa-4174-87a6-8e8e6f99d210" ItemName="PLC_GW3.Application.GVL.Direcao_fresa" ItemDisplayName="Direcao_fresa" />
+      <Item9 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="e81bd910-699c-48c1-b8e9-6fcf700892fa" ItemName="PLC_GW3.Application.GVL.Direcao_fresa_pos" ItemDisplayName="Direcao_fresa_pos" />
+      <Item10 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="817a09a1-93c4-423f-ba38-5f294144f5fd" ItemName="PLC_GW3.Application.GVL.Direcao_torno" ItemDisplayName="Direcao_torno" />
+      <Item11 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="7ef250d6-4c98-4b40-9352-171f622527a6" ItemName="PLC_GW3.Application.GVL.Direcao_torno_pos" ItemDisplayName="Direcao_torno_pos" />
+      <Item12 InputPointIOKey="142dc9f9-7ef9-4e26-8940-54bab7da1f2e" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Emergencia" ItemDisplayName="Emergencia" />
+      <Item13 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="0747752a-c88b-4bc7-9685-5656e9932f06" ItemName="PLC_GW3.Application.GVL.Esteira_balanca_Fresa" ItemDisplayName="Esteira_balanca_Fresa" />
+      <Item14 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="0ba4c97b-c403-44db-80d4-09150c8f92a8" ItemName="PLC_GW3.Application.GVL.Esteira_balanca_Torno" ItemDisplayName="Esteira_balanca_Torno" />
+      <Item15 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="f0bb5572-fe90-491d-bd2f-31efb941a2e0" ItemName="PLC_GW3.Application.GVL.Esteira_final1" ItemDisplayName="Esteira_final1" />
+      <Item16 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="7ba3f2d9-5234-449a-bc06-d9b12cdbafd6" ItemName="PLC_GW3.Application.GVL.Esteira_final2" ItemDisplayName="Esteira_final2" />
+      <Item17 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="55fe2f33-aab4-4f39-94a0-f64e6436fb6b" ItemName="PLC_GW3.Application.GVL.Esteira_final3" ItemDisplayName="Esteira_final3" />
+      <Item18 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="e5338166-2a1b-4578-a869-e469e057417d" ItemName="PLC_GW3.Application.GVL.Esteira_Fresa1" ItemDisplayName="Esteira_Fresa1" />
+      <Item19 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="514203d9-be21-4b97-a0ab-97cf9ec94d1c" ItemName="PLC_GW3.Application.GVL.Esteira_Fresa2" ItemDisplayName="Esteira_Fresa2" />
+      <Item20 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="ec89fd1e-414d-4b41-be66-740655cf5b6a" ItemName="PLC_GW3.Application.GVL.Esteira_Fresa3" ItemDisplayName="Esteira_Fresa3" />
+      <Item21 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="65bb40a9-c496-4878-9e01-1716de1009be" ItemName="PLC_GW3.Application.GVL.Esteira_Fresa4" ItemDisplayName="Esteira_Fresa4" />
+      <Item22 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="bd5c25b7-1ccb-43ec-be71-40ce1128220a" ItemName="PLC_GW3.Application.GVL.Esteira_inicio1" ItemDisplayName="Esteira_inicio1" />
+      <Item23 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="c3033c30-dcd8-408f-a1a6-e1ecd5221137" ItemName="PLC_GW3.Application.GVL.Esteira_inicio2" ItemDisplayName="Esteira_inicio2" />
+      <Item24 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="b4e03606-911a-4603-9296-d0dec71eb453" ItemName="PLC_GW3.Application.GVL.Esteira_inicio_Fresa1" ItemDisplayName="Esteira_inicio_Fresa1" />
+      <Item25 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="d34f3f24-7577-4793-8d66-71db46ba7884" ItemName="PLC_GW3.Application.GVL.Esteira_inicio_Fresa2" ItemDisplayName="Esteira_inicio_Fresa2" />
+      <Item26 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="26837693-5642-472c-aa4f-9955a41a6545" ItemName="PLC_GW3.Application.GVL.Esteira_inicio_Torno1" ItemDisplayName="Esteira_inicio_Torno1" />
+      <Item27 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="7a2ae448-c9d9-43d6-983e-6789fe58d7ec" ItemName="PLC_GW3.Application.GVL.Esteira_inicio_Torno2" ItemDisplayName="Esteira_inicio_Torno2" />
+      <Item28 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="3a5a74a9-f62e-44e0-809b-1feaa76b862b" ItemName="PLC_GW3.Application.GVL.Esteira_MP_direita" ItemDisplayName="Esteira_MP_direita" />
+      <Item29 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="4589c1c3-c588-40df-a13e-058739a0943c" ItemName="PLC_GW3.Application.GVL.Esteira_MP_esquerda" ItemDisplayName="Esteira_MP_esquerda" />
+      <Item30 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="99f84607-e71d-47ec-a9af-cd6006471832" ItemName="PLC_GW3.Application.GVL.Esteira_Torno1" ItemDisplayName="Esteira_Torno1" />
+      <Item31 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="dcab81af-5d18-423d-bded-31680e6d46ae" ItemName="PLC_GW3.Application.GVL.Esteira_Torno2" ItemDisplayName="Esteira_Torno2" />
+      <Item32 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="fdac8122-2400-423a-9ef6-c600ded59abb" ItemName="PLC_GW3.Application.GVL.Esteira_Torno3" ItemDisplayName="Esteira_Torno3" />
+      <Item33 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="5d0d218f-0db2-432b-af62-cf82cd35b843" ItemName="PLC_GW3.Application.GVL.Esteira_Torno4" ItemDisplayName="Esteira_Torno4" />
+      <Item34 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Liga" ItemDisplayName="Liga" />
+      <Item35 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="689eb85d-12e5-495d-b0a7-e5167b0fcd85" ItemName="PLC_GW3.Application.GVL.Luz_start" ItemDisplayName="Luz_start" />
+      <Item36 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="fb3673c2-8440-4776-90c6-58152a92b3ef" ItemName="PLC_GW3.Application.GVL.Luz_stop" ItemDisplayName="Luz_stop" />
+      <Item37 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="a9b2b678-be92-45d0-a00c-cfd2acdabb2d" ItemName="PLC_GW3.Application.GVL.Maquina_Fresa_Start" ItemDisplayName="Maquina_Fresa_Start" />
+      <Item38 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="a97937f4-77ef-4dba-87f5-c225af7a8bcd" ItemName="PLC_GW3.Application.GVL.Maquina_Torno_Start" ItemDisplayName="Maquina_Torno_Start" />
+      <Item39 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="59fb38de-93a0-458c-b735-d05b05058fd7" ItemName="PLC_GW3.Application.GVL.MP_rotacao" ItemDisplayName="MP_rotacao" />
+      <Item40 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="7a10d792-a1de-469a-b305-940c85d1baef" ItemName="PLC_GW3.Application.GVL.MP_ventosa" ItemDisplayName="MP_ventosa" />
+      <Item41 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="19086f20-db62-4db2-802e-8c16bb071855" ItemName="PLC_GW3.Application.GVL.MP_X" ItemDisplayName="MP_X" />
+      <Item42 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="3a8ddd68-46bf-4657-bbbe-4e31f5bfae41" ItemName="PLC_GW3.Application.GVL.MP_Z" ItemDisplayName="MP_Z" />
+      <Item43 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="a3c2a59c-c667-40b5-b447-2119661205cf" ItemName="PLC_GW3.Application.GVL.Robo_eixo_X1" ItemDisplayName="Robo_eixo_X1" />
+      <Item44 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="2c79715b-3093-44a9-926d-99d3f7164f02" ItemName="PLC_GW3.Application.GVL.Robo_eixo_X2" ItemDisplayName="Robo_eixo_X2" />
+      <Item45 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="6536098e-da14-42d8-b0ee-ceafe0ebe881" ItemName="PLC_GW3.Application.GVL.Robo_eixo_Y1" ItemDisplayName="Robo_eixo_Y1" />
+      <Item46 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="6b72bc14-0f4b-40d4-999a-57e19d2643f1" ItemName="PLC_GW3.Application.GVL.Robo_eixo_Y2" ItemDisplayName="Robo_eixo_Y2" />
+      <Item47 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="2925a400-794f-4e3b-94fc-396e331b20c5" ItemName="PLC_GW3.Application.GVL.Robo_eixo_Z1" ItemDisplayName="Robo_eixo_Z1" />
+      <Item48 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="9ad2d36b-e587-4c17-b300-ed66e0dc6297" ItemName="PLC_GW3.Application.GVL.Robo_eixo_Z2" ItemDisplayName="Robo_eixo_Z2" />
+      <Item49 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="a889029b-6288-4698-b018-f975d0789c6c" ItemName="PLC_GW3.Application.GVL.Robo_rotacao1" ItemDisplayName="Robo_rotacao1" />
+      <Item50 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="2da73f1a-a35b-4446-8f72-f3f2297ad718" ItemName="PLC_GW3.Application.GVL.Robo_rotacao2" ItemDisplayName="Robo_rotacao2" />
+      <Item51 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="632de58a-4e7b-4ce2-a0f4-b931e5249a1a" ItemName="PLC_GW3.Application.GVL.Robo_ventosa1" ItemDisplayName="Robo_ventosa1" />
+      <Item52 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="b300b9ac-aa51-4f8a-a41a-6dc6d9b20eef" ItemName="PLC_GW3.Application.GVL.Robo_ventosa2" ItemDisplayName="Robo_ventosa2" />
+      <Item53 InputPointIOKey="ac0e274b-e2c9-403f-be2c-2c4153a4dbfe" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_central_final1" ItemDisplayName="Sensor_central_final1" />
+      <Item54 InputPointIOKey="f70dcfc2-e01d-45ab-a5ea-e675d9b9318f" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_central_final2" ItemDisplayName="Sensor_central_final2" />
+      <Item55 InputPointIOKey="c19b308d-4449-4352-9306-d2aaf31e1c34" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_central_final3" ItemDisplayName="Sensor_central_final3" />
+      <Item56 InputPointIOKey="8b3a556a-5736-44d3-828a-d711b990ebd4" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_central_inicio1" ItemDisplayName="Sensor_central_inicio1" />
+      <Item57 InputPointIOKey="9f7f813f-2313-43fa-9c1e-46b0b0bf0406" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_central_inicio2" ItemDisplayName="Sensor_central_inicio2" />
+      <Item58 InputPointIOKey="a03e39dd-c684-4431-9850-401a5f9b6b28" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_final1" ItemDisplayName="Sensor_final1" />
+      <Item59 InputPointIOKey="797c5155-de96-4dac-8355-fc5d090353b9" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_final2" ItemDisplayName="Sensor_final2" />
+      <Item60 InputPointIOKey="b2944bb0-e02c-47f4-82dc-25a919a12e75" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_Fresa" ItemDisplayName="Sensor_Fresa" />
+      <Item61 InputPointIOKey="69932e7e-20c8-4dfe-ab2c-a25967416f17" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_Indutivo" ItemDisplayName="Sensor_Indutivo" />
+      <Item62 InputPointIOKey="00b86393-82a7-467a-b3a0-c79d433ed761" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_Indutivo2" ItemDisplayName="Sensor_Indutivo2" />
+      <Item63 InputPointIOKey="345623b8-dec9-4d53-8760-4fbf200d51b2" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_inicio1" ItemDisplayName="Sensor_inicio1" />
+      <Item64 InputPointIOKey="b2d939d6-6065-4e42-844a-7f223ab08ec3" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_inicio2" ItemDisplayName="Sensor_inicio2" />
+      <Item65 InputPointIOKey="8d2d683b-21e3-4f5b-8b0d-da00210b7d7c" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_MP" ItemDisplayName="Sensor_MP" />
+      <Item66 InputPointIOKey="3175153c-9a09-411c-bb0d-7f4ce0994815" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_MP_final" ItemDisplayName="Sensor_MP_final" />
+      <Item67 InputPointIOKey="fa4ef351-aa59-458a-86fe-42257ed98bf7" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_MP_inicio" ItemDisplayName="Sensor_MP_inicio" />
+      <Item68 InputPointIOKey="41fb6a03-15af-42c9-9b41-449b4d0f0d32" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_Robo1" ItemDisplayName="Sensor_Robo1" />
+      <Item69 InputPointIOKey="1e858a09-a477-4d58-9f33-6c98a3abb699" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_Robo2" ItemDisplayName="Sensor_Robo2" />
+      <Item70 InputPointIOKey="60f83cc4-c495-4071-a351-d3ee6183f70d" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Sensor_Torno" ItemDisplayName="Sensor_Torno" />
+      <Item71 InputPointIOKey="ecb18e54-6a43-4b6b-bae5-ecfcdd1d8522" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Start" ItemDisplayName="Start" />
+      <Item72 InputPointIOKey="3fba06dd-ea16-4404-959a-2cee83fd65d2" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.Application.GVL.Stop" ItemDisplayName="Stop" />
+      <Item73 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.__CommState" ItemDisplayName="__CommState" />
+      <Item74 InputPointIOKey="00000000-0000-0000-0000-000000000000" OutputPointIOKey="00000000-0000-0000-0000-000000000000" ItemName="PLC_GW3.__CommStateOK" ItemDisplayName="__CommStateOK" />
+    </OPCClientDA>
+    <SiemensLOGOTCP>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="2" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="200" NumericOutputOffset="0" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <LOGOProperties WriteDiscreteToVM="False" WriteNumericToVM="False" ScaleFactor="100" />
+    </SiemensLOGOTCP>
+    <SiemensS7300S7400TCP>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="3" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="200" NumericOutputOffset="4" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <S7Properties UseWords="False" />
+      <S7-200Properties WriteDiscreteToVM="False" WriteNumericToVM="False" />
+    </SiemensS7300S7400TCP>
+    <SiemensS71200S71500TCP>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="8" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="100" NumericOutputOffset="100" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <S7Properties UseWords="False" />
+    </SiemensS71200S71500TCP>
+    <SiemensS7PLCSIM>
+      <PointIOCount BitInputCount="16" BitOutputCount="16" FloatInputCount="0" FloatOutputCount="0" IntInputCount="0" IntOutputCount="0" NumericInputCount="8" NumericOutputCount="8" />
+      <PointIOOffset BitInputOffset="0" BitOutputOffset="0" FloatInputOffset="0" FloatOutputOffset="0" IntInputOffset="0" IntOutputOffset="0" NumericInputOffset="30" NumericOutputOffset="30" />
+      <BitInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitInput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput8 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput9 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput10 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput11 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput12 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput13 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput14 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <BitOutput15 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericInput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput0 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput1 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput2 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput3 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput4 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput5 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput6 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <NumericOutput7 PointIOKey="00000000-0000-0000-0000-000000000000" />
+      <Properties UseWords="False" />
+    </SiemensS7PLCSIM>
+  </Drivers>
+  <Screenshot Data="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" />
+</FactoryIO>
